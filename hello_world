@@ -1,0 +1,9 @@
+# Mi primer script
+# Iniciando mi viaje
+print("¡Hola! Soy Rafael")
+nombre = "Rafael"
+año_inicio = 2027
+año_egreso = 2031
+años_estudio = año_egreso - año_inicio
+print(f"Yo, {nombre}, estudiaré por {años_estudio} años")
+print(f"De {año_inicio} a {año_egreso})
