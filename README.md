@@ -6,7 +6,6 @@ convertirme en un **Quantitative Economist**.
 ## El Plan
 
 - **Carrera 1:** Ciencia de Datos (UCSP) - 2027 a 2031
-- **Carrera 2:** Economía (Universidad Europea) - 2027 a 2031
 - **Meta:** Senior Quant Economist o Fintech Data Scientist
 
 ## Habilidades a Desarrollar
